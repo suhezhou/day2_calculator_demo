@@ -1,0 +1,14 @@
+-rootPath
+D:/Qt_qml_proj/calculator_demo
+-cmake-output
+-output-file
+D:/Qt_qml_proj/calculator_demo/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/qml_imports/appcalculator_demo_conf.cmake
+-importPath
+D:/Qt_qml_proj/calculator_demo/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/calculator_demo
+-importPath
+D:/Qt_qml_proj/calculator_demo/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.9.3/mingw_64/qml
+-qrcFiles
+D:/Qt_qml_proj/calculator_demo/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/qmake_calculator_demo.qrc
+D:/Qt_qml_proj/calculator_demo/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/appcalculator_demo_raw_qml_0.qrc

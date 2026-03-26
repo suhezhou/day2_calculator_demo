@@ -1,0 +1,6 @@
+module calculator_demo
+typeinfo appcalculator_demo.qmltypes
+prefer :/qt/qml/calculator_demo/
+Main 254.0 Main.qml
+depends QtQuick
+

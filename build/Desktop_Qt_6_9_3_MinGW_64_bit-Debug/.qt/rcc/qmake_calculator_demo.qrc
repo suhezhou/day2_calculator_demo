@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/calculator_demo">
+    <file alias="qmldir">D:/Qt_qml_proj/calculator_demo/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/calculator_demo/qmldir</file>
+  </qresource>
+</RCC>
+

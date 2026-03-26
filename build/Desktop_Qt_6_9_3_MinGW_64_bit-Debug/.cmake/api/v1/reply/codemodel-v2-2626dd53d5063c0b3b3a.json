@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-909dd5943145262f8e4b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "calculator_demo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-ffc8a9f8ca22e8625824.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-5ec80ffa435c29ccd1d1.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-519c2cac2f85e769662b.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-dc567eb84bbe81eb4af1.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-c3341d4c8d22060381ab.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo-Debug-23914ac06982189ddb01.json",
+					"name" : "appcalculator_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_autogen-Debug-8f429e09acfe7e6ee29f.json",
+					"name" : "appcalculator_demo_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_autogen_timestamp_deps-Debug-24f5cb6299e9c5779423.json",
+					"name" : "appcalculator_demo_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_copy_qml-Debug-ebb454d08cacce423ffe.json",
+					"name" : "appcalculator_demo_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_copy_res-Debug-5bd8a9022a33d46db60f.json",
+					"name" : "appcalculator_demo_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_qmlimportscan-Debug-0097d5b4132786b990c6.json",
+					"name" : "appcalculator_demo_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_qmllint-Debug-6a7142f87db2098f54d4.json",
+					"name" : "appcalculator_demo_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_qmllint_json-Debug-054c5d279098c12b67f0.json",
+					"name" : "appcalculator_demo_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_qmllint_module-Debug-ef6fd836d936c5bb5b2e.json",
+					"name" : "appcalculator_demo_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appcalculator_demo_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appcalculator_demo_qmltyperegistration-Debug-938ae4177489e24b1f15.json",
+					"name" : "appcalculator_demo_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appcalculator_demo_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appcalculator_demo_aotstats_target-Debug-7422b0ab3344e6acae22.json",
+					"name" : "module_appcalculator_demo_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Qt_qml_proj/calculator_demo/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug",
+		"source" : "D:/Qt_qml_proj/calculator_demo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
